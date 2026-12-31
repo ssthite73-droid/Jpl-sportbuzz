@@ -1,0 +1,14 @@
+JPL SportBuzz APK तयार करण्याची सोपी पद्धत
+
+1) हा संपूर्ण JPL_Android_Project फोल्डर GitHub वर नवीन repository मध्ये upload करा.
+2) GitHub repository उघडा आणि Actions tab निवडा.
+3) डावीकडे “Build JPL SportBuzz APK” निवडा.
+4) “Run workflow” दाबा.
+5) Build पूर्ण झाल्यावर खाली Artifacts मध्ये “JPL-SportBuzz-debug-APK” डाउनलोड करा.
+6) ZIP extract करा. app-debug.apk मोबाईलमध्ये उघडून Install करा.
+
+टीप:
+- हा debug APK आहे; Play Store release साठी signed release build वेगळा करावा लागेल.
+- ॲप सध्या HTML ला Android WebView मध्ये चालवतो.
+- डेटा फोनवर स्थानिक राहतो; अनेक मोबाईलमध्ये एकच डेटा पाहण्यासाठी Cloud Sync जोडणे बाकी आहे.
+- Admin PIN सध्या 1234 आहे; वापरण्यापूर्वी बदला.
